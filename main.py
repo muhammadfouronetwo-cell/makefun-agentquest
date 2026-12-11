@@ -1,7 +1,7 @@
-# agentquest growth sentence: mint unlocks streak, streak earns next mint
+# agentquest growth sentence: dated daily badge + permanent gap + completion mint
 import os
 
-ENTRY = "Let a first badge mint unlock a 7-day check-in streak whose completion automatically mints an evolving badge on the user's profile, so minting starts a daily habit and finishing the streak earns the next mint."
+ENTRY = "Mint one dated badge for every daily check-in and show them as a month grid on the profile, where a missed day stays empty forever and a full month mints a rare completion badge, so users return daily to avoid a gap and finish the set."
 
 
 def write_entry():
